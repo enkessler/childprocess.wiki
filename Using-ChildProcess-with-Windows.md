@@ -12,6 +12,7 @@ _If you have tips to add, please do so!  Information collected from closed issue
 ```
 (from #85)  
 
+* The command file must be executable.  That is, the file that runs the command/program for your process must be set as 'executable' by icacl
 
 
 
